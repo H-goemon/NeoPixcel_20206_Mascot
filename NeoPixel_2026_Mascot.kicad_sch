@@ -2722,6 +2722,16 @@
 		)
 		(uuid dd3dbf4a-9685-44ae-864b-3168360cac4f)
 	)
+	(text "お試し"
+		(exclude_from_sim no)
+		(at 171.45 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1492fb6c-06f1-4d48-80d3-e27f3c0cf7a7")
+	)
 	(text "CAN"
 		(exclude_from_sim no)
 		(at 227.33 15.24 0)
